@@ -1,0 +1,52 @@
+{
+  "table_1_cells": 16,
+  "full_precision_SI_source_values": {
+    "S1a": 42,
+    "S1b": 21,
+    "S1d": 24,
+    "S2a": 28,
+    "S2d": 18,
+    "S2g": 21,
+    "S2h": 48,
+    "S2i": 12,
+    "S3": 72,
+    "S4a": 18,
+    "S4h": 70,
+    "S4i": 48,
+    "S5a": 36,
+    "S5b": 16,
+    "S1c": 40,
+    "S2b": 30,
+    "S2c": 20,
+    "S2e": 14,
+    "S2f": 18,
+    "S4b": 74,
+    "S4c": 36,
+    "S4d": 28,
+    "S4e": 24,
+    "S4f": 48,
+    "S4g": 28
+  },
+  "evidence_map_entries": 36,
+  "source_file_or_directory_locations": 130,
+  "total_SI_values_from_source_rows": 834,
+  "main_figure_labels_from_source": 119,
+  "candidate_omissions": 75,
+  "recovery_pilot_inputs": 384,
+  "direct_matches_with_printed_SI": 834,
+  "published_rounding_differences": [],
+  "resolved_rounding_corrections": [
+    {
+      "table": "S4b",
+      "row": "7",
+      "numeric_position": "4",
+      "contrast": "Panel 1 BA minus No-proximity at width 50",
+      "field": "Pointwise conditional 95% upper limit",
+      "unit": "P@25 percentage points",
+      "previous_printed": "0.020",
+      "unrounded": "0.0194988785822",
+      "direct_rounding": "0.019",
+      "source": "decision_study/allocation/results/contrasts.csv"
+    }
+  ]
+}

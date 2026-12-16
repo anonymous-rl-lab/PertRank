@@ -1,0 +1,18 @@
+{
+  "publication_version": "v48",
+  "scientific_base_archive": "PRW_v45_GitHub.zip",
+  "scientific_base_archive_bytes": 78971159,
+  "scientific_base_archive_sha256": "6b047bc4073441261ce823bf83fe28703d257e4bc880f5f9ec6f3a4293747447",
+  "scientific_outputs_changed": false,
+  "numerical_algorithm_version": "0.2.0+v35",
+  "figure_renderer": "Figure_source/v48/build_figures.py",
+  "frozen_figure_input_files": 48,
+  "frozen_figure_inputs_byte_identical": 48,
+  "historical_strict_archive_sha256": "cfdf7711febebd6799a11f820f8a9f19cdf37b67c6198c2b230681da1bc3f873",
+  "previous_publication_archive": "PRW_v47_GitHub.zip",
+  "previous_publication_archive_sha256": "6fd75a7659583fe06a650eed002b36c68a2aa04e6905a84f52972b0f34702b77",
+  "numerical_result_changes": [],
+  "display_corrections": [
+    "Table S4b, panel 1 No proximity: CI upper limit rounded directly to 0.019 from 0.0194988785822"
+  ]
+}

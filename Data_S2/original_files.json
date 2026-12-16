@@ -1,0 +1,226 @@
+{
+  "baseline_confirmation/HepG2__genes__b30/calibration.json": {
+    "bytes": 17786,
+    "sha256": "48b17dbee116670ce4ee810aaa9e718c466536bfeb7e08ca677b07d935192f18"
+  },
+  "baseline_confirmation/HepG2__genes__b30/results.csv": {
+    "bytes": 121675,
+    "sha256": "0a2d6cf3ab0d9a20d7618998fcaa3cc826f9f1a92a88880d325f7443c96fb591"
+  },
+  "baseline_confirmation/Jurkat__genes__b30/calibration.json": {
+    "bytes": 17871,
+    "sha256": "e55f5f5c534a1fc49dbf7e6fb4a64bce2db124e570da1039130df2da458642dc"
+  },
+  "baseline_confirmation/Jurkat__genes__b30/results.csv": {
+    "bytes": 119520,
+    "sha256": "5677e29d641bc90fc2ff4452f44730203f74d286f6de3880de1dda5c76c72953"
+  },
+  "baseline_confirmation/K562_essential__genes__b30/calibration.json": {
+    "bytes": 17845,
+    "sha256": "5910b57914d6ca344fa7cbd6a447fbd160ddcbb3fd06bdfc72ce3b532443a4be"
+  },
+  "baseline_confirmation/K562_essential__genes__b30/results.csv": {
+    "bytes": 122196,
+    "sha256": "bb3038b0582994fdf513d4798f64636aec918c380ea91f377c987365895b4fdc"
+  },
+  "baseline_confirmation/RPE1__genes__b30/calibration.json": {
+    "bytes": 17838,
+    "sha256": "148e431bf5ae374d2a40e68ba178b27dc102fe40b68c2c9314fdff38533df15c"
+  },
+  "baseline_confirmation/RPE1__genes__b30/results.csv": {
+    "bytes": 118692,
+    "sha256": "627d9f4f9d8e525a37445a14a21adc43bc05aa39a0dfe05d42713320555a5414"
+  },
+  "caches/HepG2/genes_online.npz": {
+    "bytes": 4983347,
+    "sha256": "7ae01f967c8f86262e8752af7c5e6683ef26efb45b3ef1629589332fb31048c8"
+  },
+  "caches/HepG2/genes_reference.npz": {
+    "bytes": 132401,
+    "sha256": "7723fc97b478ba4fcab10b15445dbc0898b04cafb80fa02d47befbfb65715c09"
+  },
+  "caches/Jurkat/genes_online.npz": {
+    "bytes": 15210875,
+    "sha256": "b56b2268c6c9a6567fe0f1cdba179d75b88409509bfa8067fd74a8e5d3a31d7d"
+  },
+  "caches/Jurkat/genes_reference.npz": {
+    "bytes": 267346,
+    "sha256": "0b7cec13585ae516e2684e8eb7796c0a818fe4525ad84b29b7ba820fa1faad10"
+  },
+  "caches/K562_essential/genes_online.npz": {
+    "bytes": 30909159,
+    "sha256": "f86246c89a927f7e1a6aa3895a54e4d80ccbac268f8544e33b3876355546d364"
+  },
+  "caches/K562_essential/genes_reference.npz": {
+    "bytes": 523509,
+    "sha256": "d781ca97ab6e3398852b8e032f631b296a7c97f0690dd404b6ad1364cdcc2e5e"
+  },
+  "caches/RPE1/genes_online.npz": {
+    "bytes": 14253708,
+    "sha256": "887e4e9b120c1fc42f0f17502548a7077f2d1222a7e78bda665e076ac143b1bf"
+  },
+  "caches/RPE1/genes_reference.npz": {
+    "bytes": 254291,
+    "sha256": "cc012844ca392b2974be83339e99e30a35ceb4709a323173107c7f4bbcdae8c1"
+  },
+  "engine/fixed_target_engine.py": {
+    "bytes": 38989,
+    "sha256": "674b1f89d84946f8f481394365c2b337634823b907b967d8ee27ffc5dc00fff7"
+  },
+  "independent_results_audit/paired_by_source_bootstrap.csv": {
+    "bytes": 137665,
+    "sha256": "9490480573d944efa8616c5710e5f9c7b186a04cbd5663a1368ae4dd85e9644f"
+  },
+  "independent_results_audit/paired_equal_source_bootstrap.csv": {
+    "bytes": 30255,
+    "sha256": "7757f85fbda7477a0258eec3283bb2cdb3414d6f1a49d9557bbd56ca127b5566"
+  },
+  "new_target_validation/original/HepG2__genes__b30/calibration.json": {
+    "bytes": 35867,
+    "sha256": "713b086e24b31890446a70cc7e21c83c1401987ad8ec0b18c761dc11f2ab8d7d"
+  },
+  "new_target_validation/original/HepG2__genes__b30/results.csv": {
+    "bytes": 257595,
+    "sha256": "d2f0a5ccfa8c206e7893c52b437254a4aa6ae2de31e2da647f829e4959340611"
+  },
+  "new_target_validation/original/Jurkat__genes__b30/calibration.json": {
+    "bytes": 35888,
+    "sha256": "0ccd4cafbbda517f2639959e763139213c50b008e4827d42c2370e9feca3d281"
+  },
+  "new_target_validation/original/Jurkat__genes__b30/results.csv": {
+    "bytes": 254060,
+    "sha256": "0ffc3e9097570ee79557b30a80118918e7ad87e2f5139034f724bb70f72bf70e"
+  },
+  "new_target_validation/original/K562_essential__genes__b30/calibration.json": {
+    "bytes": 35799,
+    "sha256": "044ea93508d25078f4d7648d562e795b30071f205d4978efc03da4075e3691c6"
+  },
+  "new_target_validation/original/K562_essential__genes__b30/results.csv": {
+    "bytes": 259828,
+    "sha256": "c6ff59f03abb2d7c11a06950d6e8ee4a4d265c491c767ae38859dfc0037af8c2"
+  },
+  "new_target_validation/original/RPE1__genes__b30/calibration.json": {
+    "bytes": 35886,
+    "sha256": "e61fc32657a37e22f6beada9c0aef19b12c03b69bb42b1ae0bd4d3e662db4034"
+  },
+  "new_target_validation/original/RPE1__genes__b30/results.csv": {
+    "bytes": 252259,
+    "sha256": "b600889fe622b2e143a72102db829d228a65d9be89fcf05591cd89c45fd9dda5"
+  },
+  "new_target_validation/original/audit/paired_by_source_bootstrap.csv": {
+    "bytes": 24202,
+    "sha256": "38b4651f6d23a03d785390cd9cdf3af591d1d697dcd2724485f68c29f7fa5ffa"
+  },
+  "new_target_validation/original/audit/paired_equal_source_bootstrap.csv": {
+    "bytes": 5491,
+    "sha256": "76653269b905c573d90453bb25d9a0be7435a6074da8e73cc157bee367542afa"
+  },
+  "validation_caches/HepG2/genes_online.npz": {
+    "base": "caches/HepG2/genes_online.npz",
+    "blocks": [
+      [
+        2551,
+        2331,
+        76424
+      ],
+      [
+        2617,
+        78801,
+        2296780
+      ],
+      [
+        2675,
+        2375619,
+        393456
+      ]
+    ],
+    "bytes": 5250969,
+    "delta_sha256": "dd23c773ead940db700dfaba53b54fc2bccd80a9a91566aaabcb5e87291d5d76",
+    "sha256": "3435737ea28b664b8a5e4beee832d2dc19877f091ec0573f790972eadfa60689"
+  },
+  "validation_caches/HepG2/genes_reference.npz": {
+    "bytes": 132445,
+    "sha256": "df54012249b47f8d8e22140bef697cc6500126fc4fc6f5632a2b395f470928d4"
+  },
+  "validation_caches/Jurkat/genes_online.npz": {
+    "base": "caches/Jurkat/genes_online.npz",
+    "blocks": [
+      [
+        3516,
+        3296,
+        207858
+      ],
+      [
+        3582,
+        211200,
+        8377137
+      ],
+      [
+        3640,
+        8588375,
+        1070719
+      ]
+    ],
+    "bytes": 15836750,
+    "delta_sha256": "7d2125ad1af8e41757fa821c04b1fd2f4ecc5638174a09fccc3080b7cd906432",
+    "sha256": "91a69ab5a464f4111968db4bd10dbf2e1536fe1871620d8a5f5c166392d9811e"
+  },
+  "validation_caches/Jurkat/genes_reference.npz": {
+    "bytes": 267315,
+    "sha256": "f6bedd3d0762e9fada065ff0e2b0a030824ba6122b4eaa9cfd9af965626e81a3"
+  },
+  "validation_caches/K562_essential/genes_online.npz": {
+    "base": "caches/K562_essential/genes_online.npz",
+    "blocks": [
+      [
+        5047,
+        4827,
+        408921
+      ],
+      [
+        5113,
+        413794,
+        16552017
+      ],
+      [
+        5171,
+        16965849,
+        2109683
+      ]
+    ],
+    "bytes": 31855824,
+    "delta_sha256": "a9ff8bed41e24c66d5d789046ea824ecf81274fc95cb8add53db6db0c863039b",
+    "sha256": "f856c3dae13d03522671efe0e56fd68dcddc2ee496c363b9cefe94dfbde8cca1"
+  },
+  "validation_caches/K562_essential/genes_reference.npz": {
+    "bytes": 523559,
+    "sha256": "69f96b4ebcff2b0dd281992280aca816fea5253fb7a8ccce089225e2f6930717"
+  },
+  "validation_caches/RPE1/genes_online.npz": {
+    "base": "caches/RPE1/genes_online.npz",
+    "blocks": [
+      [
+        3503,
+        3283,
+        197104
+      ],
+      [
+        3569,
+        200433,
+        7958318
+      ],
+      [
+        3627,
+        8158789,
+        1018151
+      ]
+    ],
+    "bytes": 14902061,
+    "delta_sha256": "2e86370b34631a052bde67be74598b9113139e021cc0acee04e01bf2961eb689",
+    "sha256": "95dc116b3385c523b621b2719680e48215b65fe619667ee142e63d10f0cd8fd3"
+  },
+  "validation_caches/RPE1/genes_reference.npz": {
+    "bytes": 254301,
+    "sha256": "a34f57a07b8c0eab489cac5c6e7eb98cbf4c91d02fdfce7d8011ae5d2817b9a7"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "figures_shared/Figure_1B_loadings.csv": "e3688e15c58ab8cf010450e65e75aa2452a8115104e80e1fc438c5de85eca997",
+  "figures_shared/Figure_1CD_precision.csv": "e1f6cbc4817c4933f346b883ce2cf9fede74c55164eda49b848c18437a5d89ab",
+  "figures_shared/Figure_3ABC_candidates.csv": "39bf41a10bedd02972fbdc18adf5c6aa3b6e68aea4ab8c8ac9620d96efc4dbc1",
+  "figures_shared/Figure_3D_counts.csv": "c0ec9ef6d950f2eabb4fcb2727e36d21ab73a625b3544d6f9f99200df22fd5d2",
+  "estimator_figure/values.csv": "9b08d79c5093d362eabd63ed1930e96923bc70f3e833c2fba7547c8eadf53939",
+  "mechanism/results/all_lists.csv": "43fb6ca0ac5e090510c2cbe5ecf6ed5e83274ee02e9906305826b00cfdffbc48",
+  "programs/d3_tables/interaction/program_interactions.csv": "a6a0fecb6cce2d82069a4348bab3f199839b797b6698214137b1cf4f61bd38de",
+  "programs/external_summary.json": "ebd1cf2db1fcfd0717971389b96e6728050ec657b9b170ca2e4a23d5ef13300e",
+  "programs/external_method_scores.csv": "f224e51e92f4c36c27ee602f563f7c5e05cb809786d5287fe1330cfe01d0beaa",
+  "decision_study/checks/results/readout_swaps.csv": "b45e46883eb17655c4b6147647cc6465bd3608da4fc7b680dd4f6d3d02e33015",
+  "mechanism/results/swaps_by_program.csv": "d116d614dbdb361fc01827f2db3d63eca7ce73ac6a68525db9424267841dc7af",
+  "decision_study/profile/results/paired.csv": "36237e951b469a13d5ad5eae29bd4cee7271bf5da35f4fedcd90d1138c96e647",
+  "decision_study/allocation/results/contrasts.csv": "d0ddaf264218d8ff462e647067ddd4bd665c1be16d20e23761ac6b237f7e42ca",
+  "depth/reference/eight_settings.csv": "437748de83396acb46d49a01d823428c7b393f5b0d69bec8166c3a3a423557a7",
+  "depth/reference/sensitivity.csv": "4c623d869d412cb58e7afd3a8d410580569c7ca44c0769956fc7b917f28c9665",
+  "figures_shared/Figure_1A_contrasts.csv": "05ad0bfd77968dfc6d1bb618e80e2562ca9e65852c6dffa6eff189da98231f4a"
+}

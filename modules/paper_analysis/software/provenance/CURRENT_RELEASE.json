@@ -1,8 +1,0 @@
-{
-  "version": "0.2.0rc3",
-  "distribution": "anonymous review source",
-  "scope": "Documentation, distribution integrity and tutorial execution paths; unchanged numerical API and fixture arrays",
-  "validation": "validation/RELEASE_VALIDATION.json",
-  "public_release": false,
-  "license_changed": false
-}

@@ -1,0 +1,72 @@
+[
+  {
+    "file": "figS1_refit.csv",
+    "sha256": "4f87de75b8e8c66e2ac0e50e4663bbaee5ac1bd628acb10d40b16783862727f2",
+    "bytes": 714,
+    "archive_member": "PRW/Single_stage/PertRank/modules/current_paper/display/source_data/figures/figS1_refit.csv",
+    "archive": "PRW_v45_Reproducibility.zip"
+  },
+  {
+    "file": "figS3a_energy.csv",
+    "sha256": "5fdb4cbe680577e4c0f5295b68576b75ab64ebdf0a0f6df8d499aac5a33cdb96",
+    "bytes": 247,
+    "archive_member": "PRW/Single_stage/PertRank/modules/current_paper/display/source_data/figures/figS3a_energy.csv",
+    "archive": "PRW_v45_Reproducibility.zip"
+  },
+  {
+    "file": "figS3b_directions.csv",
+    "sha256": "63a302c55b50f04fbe46ce6a986b0f69706136f43a0d25c962fc59c5a7b1a971",
+    "bytes": 488,
+    "archive_member": "PRW/Single_stage/PertRank/modules/current_paper/display/source_data/figures/figS3b_directions.csv",
+    "archive": "PRW_v45_Reproducibility.zip"
+  },
+  {
+    "file": "figS3c_nonquery.csv",
+    "sha256": "24c48267391a5cb631e01909729e88dc225647e4b737de27daaaaf7066b52eb8",
+    "bytes": 855,
+    "archive_member": "PRW/Single_stage/PertRank/modules/current_paper/display/source_data/figures/figS3c_nonquery.csv",
+    "archive": "PRW_v45_Reproducibility.zip"
+  },
+  {
+    "file": "figS3d_adjustments.csv",
+    "sha256": "aa8fea0da898a8f39b5d3891acfe231ac12520ce5c9ad7c3f06fa69257e632c4",
+    "bytes": 2076,
+    "archive_member": "PRW/Single_stage/PertRank/modules/current_paper/display/source_data/figures/figS3d_adjustments.csv",
+    "archive": "PRW_v45_Reproducibility.zip"
+  },
+  {
+    "file": "figS4_curves.csv",
+    "sha256": "7874ec669b7f62798215d7762a5b9d82a83904b9069856bb36299ec4e97a4566",
+    "bytes": 3932,
+    "archive_member": "PRW/Single_stage/PertRank/modules/current_paper/display/source_data/figures/figS4_curves.csv",
+    "archive": "PRW_v45_Reproducibility.zip"
+  },
+  {
+    "file": "figS4_equivalence.csv",
+    "sha256": "57aee445a99a340584d25ed530ac5a9fb7eec00dd5b55fc92d6ffdeb0f6eeb75",
+    "bytes": 631,
+    "archive_member": "PRW/Single_stage/PertRank/modules/current_paper/display/source_data/figures/figS4_equivalence.csv",
+    "archive": "PRW_v45_Reproducibility.zip"
+  },
+  {
+    "file": "design_attenuation.csv",
+    "sha256": "dcf41afcc711f72fefbbeaa1044ab9c7cd1757c24f997fc0e9b80b7eea7079a4",
+    "bytes": 1000,
+    "archive_member": "PRW/Single_stage/PertRank/modules/current_paper/display/source_data/si/design_attenuation.csv",
+    "archive": "PRW_v45_Reproducibility.zip"
+  },
+  {
+    "file": "mixscale_results.json",
+    "sha256": "67c2a0f867d00b826ba14043c4e3727db12058548b1d3e642a100ac6d228dae7",
+    "bytes": 130909,
+    "archive_member": "PRW/Data_S1/source_data/v35/native_baselines/mixscale_sensitivity/RESULTS.json",
+    "archive": "PRW_v45_Reproducibility.zip"
+  },
+  {
+    "file": "rvalues_summary.json",
+    "sha256": "93acb1a559ef471711fdcb7faa88f6964912c2168d09593a8c1ff8965bbc9392",
+    "bytes": 33681,
+    "archive_member": "PRW/Data_S1/source_data/v35/native_baselines/rvalues_comparison/SUMMARY.json",
+    "archive": "PRW_v45_Reproducibility.zip"
+  }
+]

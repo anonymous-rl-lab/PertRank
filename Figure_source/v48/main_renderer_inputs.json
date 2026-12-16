@@ -1,0 +1,26 @@
+{
+  "source_data/figures_shared/draw.py": [
+    "figures_shared/Figure_1A_contrasts.csv",
+    "figures_shared/Figure_1B_loadings.csv",
+    "figures_shared/Figure_1CD_precision.csv",
+    "figures_shared/Figure_3ABC_candidates.csv",
+    "figures_shared/Figure_3D_counts.csv"
+  ],
+  "source_data/estimator_figure/draw.py": [
+    "estimator_figure/values.csv"
+  ],
+  "source_data/program_figure/draw.py": [
+    "mechanism/results/all_lists.csv",
+    "programs/d3_tables/interaction/program_interactions.csv",
+    "programs/external_summary.json",
+    "programs/external_method_scores.csv",
+    "decision_study/checks/results/readout_swaps.csv",
+    "mechanism/results/swaps_by_program.csv"
+  ],
+  "source_data/depth/draw.py": [
+    "decision_study/profile/results/paired.csv",
+    "decision_study/allocation/results/contrasts.csv",
+    "depth/reference/eight_settings.csv",
+    "depth/reference/sensitivity.csv"
+  ]
+}

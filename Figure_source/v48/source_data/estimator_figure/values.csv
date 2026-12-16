@@ -1,0 +1,43 @@
+panel,item,comparison_or_input,metric,estimate,lower95,upper95,upstream_source
+A,Rest,,delta_P@25,0.02352339508526951,0.02141788678484828,0.026305098587648672,figures/donors.csv
+A,Stimulated,,delta_P@25,0.015148317627611737,0.013088416892031402,0.017869805105024054,figures/donors.csv
+A,Original,,delta_P@25,0.01933585635644064,0.017800312868450987,0.021356644930221793,figures/geometry_interaction.csv
+A,FR rank 300,,delta_P@25,0.0190230826802541,0.017853838278492094,0.02053967354985814,figures/geometry_interaction.csv
+B,Unweighted,,P@25,0.30933014252192936,,,figures/benchmark_scores.csv
+B,rvalues,,P@25,0.29616403636290145,,,rvalues/primary_contrasts.csv
+B,ASH,,P@25,0.3226636358262293,,,figures/benchmark_scores.csv
+B,FR rank 100,,P@25,0.3498086018153544,,,figures/benchmark_scores.csv
+B,Euclidean,,P@25,0.36711455331414716,,,figures/benchmark_scores.csv
+B,PertRank,,P@25,0.3864504096705877,,,figures/benchmark_scores.csv
+C,D3,FR rank 300,delta_P@10,0.014675767918088736,0.006091069446646617,0.02209002399409383,figures/external_rna_contrasts.csv
+C,D1,FR rank 300,delta_P@10,0.029584775086505186,0.020340678302563895,0.0385515471706886,figures/external_rna_contrasts.csv
+C,D2,FR rank 300,delta_P@10,0.034083044982698964,0.024439628302033833,0.0453506124622759,figures/external_rna_contrasts.csv
+C,D3,ASH,delta_P@10,0.0015358361774744026,-0.004670050550400784,0.006448221247563308,figures/external_rna_contrasts.csv
+C,D1,ASH,delta_P@10,0.03183391003460207,0.02601339989092227,0.037581983165474606,figures/external_rna_contrasts.csv
+C,D2,ASH,delta_P@10,0.026816608996539794,0.018427258852258804,0.03688121164778078,figures/external_rna_contrasts.csv
+C,D3,rvalues,delta_P@10,0.009954788600408215,0.0030904834655433367,0.01705215179548563,rvalues/primary_contrasts.csv
+C,D1,rvalues,delta_P@10,0.031937906384273185,0.025342218331516408,0.038005773912493254,rvalues/primary_contrasts.csv
+C,D2,rvalues,delta_P@10,0.03678302453922061,0.029208720522923462,0.046214969764137095,rvalues/primary_contrasts.csv
+D,D3,Geometry at original readout,delta_P@10,0.003242320819112627,-0.002174661636124088,0.009641820853902094,new_results/four_arm_contrasts.csv
+D,D1,Geometry at original readout,delta_P@10,0.009861591695501729,0.00365821900406504,0.015258300178715791,new_results/four_arm_contrasts.csv
+D,D2,Geometry at original readout,delta_P@10,0.004671280276816609,4.336808689942018e-19,0.01025669642857143,new_results/four_arm_contrasts.csv
+D,D3,Geometry at compressed readout,delta_P@10,0.005631399317406143,-0.0004140201584226406,0.013028188079355433,new_results/four_arm_contrasts.csv
+D,D1,Geometry at compressed readout,delta_P@10,0.012975778546712802,0.0055040156664329905,0.0201162706461895,new_results/four_arm_contrasts.csv
+D,D2,Geometry at compressed readout,delta_P@10,0.004325259515570935,-0.00040735467927366327,0.009821655569007263,new_results/four_arm_contrasts.csv
+D,D3,Original minus compressed at geometry,delta_P@10,0.001877133105802048,-0.004423028628829732,0.0065001275510204095,new_results/four_arm_contrasts.csv
+D,D1,Original minus compressed at geometry,delta_P@10,-0.010380622837370242,-0.014636509737190398,-0.006249410377358494,new_results/four_arm_contrasts.csv
+D,D2,Original minus compressed at geometry,delta_P@10,0.0008650519031141872,-0.0029965362845315534,0.005350718239325251,new_results/four_arm_contrasts.csv
+A,D3 panel,,delta_P@25,0.01508348015048384,0.013464709761060668,0.016938647134723466,figures/panel_transfer.csv
+D,D3,Geometry at FR rank 300,delta_P@10,0.002559726962457337,-0.0036325096899225222,0.010082815406730925,figures/external_rna_contrasts.csv
+D,D1,Geometry at FR rank 300,delta_P@10,0.015224913494809686,0.008577405857740583,0.021632508982986867,figures/external_rna_contrasts.csv
+D,D2,Geometry at FR rank 300,delta_P@10,0.00011534025374855841,-0.004718474783981319,0.004115737670299465,figures/external_rna_contrasts.csv
+A,Rest,Input 1,delta_P@25,0.018188703967443993,,,v35/native_baselines/rvalues_comparison/D4_Rest_scores.npz
+A,Rest,Input 2,delta_P@25,0.015324854094961034,,,v35/native_baselines/rvalues_comparison/D4_Rest_scores.npz
+A,Rest,Input 3,delta_P@25,0.028345285791931497,,,v35/native_baselines/rvalues_comparison/D4_Rest_scores.npz
+A,Rest,Input 4,delta_P@25,0.02842823572827872,,,v35/native_baselines/rvalues_comparison/D4_Rest_scores.npz
+A,Rest,Input 5,delta_P@25,0.027329895843732323,,,v35/native_baselines/rvalues_comparison/D4_Rest_scores.npz
+A,Stimulated,Input 1,delta_P@25,0.023429549968018628,,,v35/native_baselines/rvalues_comparison/D4_Stim8hr_scores.npz
+A,Stimulated,Input 2,delta_P@25,0.014329145728643215,,,v35/native_baselines/rvalues_comparison/D4_Stim8hr_scores.npz
+A,Stimulated,Input 3,delta_P@25,0.016396119594109543,,,v35/native_baselines/rvalues_comparison/D4_Stim8hr_scores.npz
+A,Stimulated,Input 4,delta_P@25,0.007789377388874878,,,v35/native_baselines/rvalues_comparison/D4_Stim8hr_scores.npz
+A,Stimulated,Input 5,delta_P@25,0.013797395458412407,,,v35/native_baselines/rvalues_comparison/D4_Stim8hr_scores.npz

@@ -1,5 +1,0 @@
-{
-  "origin": "Frozen application engine retained as tests/reference_core.py",
-  "sha256": "721ce8dace4f7fcf63aceb1b7ec040c67cfb52b66601471dc414c41a6f2b0544",
-  "purpose": "Independent implementation for adapter regression verification; synthetic software fixtures only."
-}

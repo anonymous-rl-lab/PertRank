@@ -1,0 +1,2 @@
+table,row,numeric_position,contrast,field,unit,previous_printed,unrounded,direct_rounding,source
+S4b,7,4,Panel 1 BA minus No-proximity at width 50,Pointwise conditional 95% upper limit,P@25 percentage points,0.020,0.0194988785822,0.019,decision_study/allocation/results/contrasts.csv

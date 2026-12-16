@@ -1,0 +1,21 @@
+quantity,value,definition
+STAT1_E,11.0,D1 GBP1 down: candidate rank
+IRF9_E,17.0,D1 GBP1 down: candidate rank
+EGR3_E,8.0,D1 GBP1 down: candidate rank
+ZNF217_E,9.0,D1 GBP1 down: candidate rank
+hits_E,4.0,D1 GBP1 down: reference top-ten hits
+STAT1_G,8.0,D1 GBP1 down: candidate rank
+IRF9_G,9.0,D1 GBP1 down: candidate rank
+EGR3_G,17.0,D1 GBP1 down: candidate rank
+ZNF217_G,15.0,D1 GBP1 down: candidate rank
+hits_G,6.0,D1 GBP1 down: reference top-ten hits
+enter_SD,0.05169039690434745,sci-Plex3 IFN-gamma: replacement-mass-weighted response in control SD
+leave_SD,-0.0706556464474159,sci-Plex3 IFN-gamma: replacement-mass-weighted response in control SD
+seats,120.0,sci-Plex3 IFN-gamma: total list slots
+replaced,24.0,sci-Plex3 IFN-gamma: total replaced slots
+euc_P1,0.4754168431583374,Priority minus balanced depth: top-25 precision in percentage points
+euc_P2,0.4488089712144233,Priority minus balanced depth: top-25 precision in percentage points
+raw_P1,-0.2550840742979845,Priority minus balanced depth: top-25 precision in percentage points
+raw_P2,-0.2096333249123169,Priority minus balanced depth: top-25 precision in percentage points
+geo_P1,0.5330766510080689,Priority minus balanced depth: top-25 precision in percentage points
+geo_P2,0.4816481376986229,Priority minus balanced depth: top-25 precision in percentage points

@@ -1,0 +1,1 @@
+D3 and sci-Plex3 source tables and retained estimates are used by mechanism/programs.py and decision_study/synthesis/build.py. Matched signed list responses and entrants and exits are recorded by program and direction. The core program rerun is available through the repository entry point.

@@ -1,3 +1,2 @@
-# Preserve the exact bytes of archived scientific files on every platform.
-# The reproduction manifests include original LF and CRLF files.
+# Scientific manifests cover the distributed bytes on every platform.
 * -text

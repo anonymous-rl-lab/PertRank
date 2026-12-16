@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pertrank"
+version = "0.2.0+v35"
+description = "Control-geometry ranking and follow-up allocation in perturbation screens"
+readme = "Data_S2/software.md"
+requires-python = ">=3.10"
+license = "LicenseRef-Private-Review"
+license-files = ["Data_S2/LICENSE"]
+dependencies = ["numpy>=1.26", "scipy>=1.11,<1.18", "pandas>=1.5", "anndata>=0.9"]
+classifiers = ["Development Status :: 3 - Alpha", "Intended Audience :: Science/Research", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Bio-Informatics"]
+
+[project.optional-dependencies]
+review = ["matplotlib>=3.6", "h5py>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["Data_S2"]
+include = ["pertrank", "pertrank.data", "pertrank_decisions", "pertrank_decisions.engine"]
+namespaces = true
+
+[tool.setuptools.package-data]
+pertrank = ["py.typed", "data/*.npz", "data/*.json"]

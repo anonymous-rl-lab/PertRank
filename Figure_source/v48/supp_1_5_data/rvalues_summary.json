@@ -1,0 +1,1011 @@
+{
+  "analysis": "native rvalues 0.7.1 nonparametric sensitivity; original conjugate retained",
+  "tasks": {
+    "External_D3_Rest": {
+      "task": "External_D3_Rest",
+      "K": 10,
+      "scope": "complete_original_task",
+      "means": {
+        "raw": 0.2450432009129516,
+        "Euclidean": 0.25341296928327633,
+        "PertRank": 0.25665529010238897,
+        "FR": 0.24197952218430036,
+        "FR_x_Euclidean": 0.24863481228668935,
+        "FR_x_PertRank": 0.25119453924914686,
+        "ASH": 0.25511945392491475,
+        "rvalues_conjugate": 0.24670050150198086,
+        "rvalues_nonparametric": 0.24728134659402942
+      },
+      "comparisons": {
+        "raw - rvalues_nonparametric": {
+          "difference_P_at_K": -0.00223814568107783,
+          "conditional_ci95": [
+            -0.005770557094207498,
+            0.0009886132999044285
+          ]
+        },
+        "Euclidean - rvalues_nonparametric": {
+          "difference_P_at_K": 0.006131622689246913,
+          "conditional_ci95": [
+            -0.002354898473371994,
+            0.013268018999814371
+          ]
+        },
+        "PertRank - rvalues_nonparametric": {
+          "difference_P_at_K": 0.009373943508359545,
+          "conditional_ci95": [
+            0.0015152568563957221,
+            0.016199578430946358
+          ]
+        },
+        "FR - rvalues_nonparametric": {
+          "difference_P_at_K": -0.005301824409729067,
+          "conditional_ci95": [
+            -0.013519105680143282,
+            0.004065539037906448
+          ]
+        },
+        "FR_x_Euclidean - rvalues_nonparametric": {
+          "difference_P_at_K": 0.0013534656926599276,
+          "conditional_ci95": [
+            -0.009964592194005712,
+            0.009408432594493159
+          ]
+        },
+        "FR_x_PertRank - rvalues_nonparametric": {
+          "difference_P_at_K": 0.003913192655117442,
+          "conditional_ci95": [
+            -0.0060641636218596185,
+            0.01311948405742826
+          ]
+        },
+        "ASH - rvalues_nonparametric": {
+          "difference_P_at_K": 0.00783810733088533,
+          "conditional_ci95": [
+            0.0030743441032512558,
+            0.013987087230806492
+          ]
+        },
+        "rvalues_conjugate - rvalues_nonparametric": {
+          "difference_P_at_K": -0.0005808450920485597,
+          "conditional_ci95": [
+            -0.004200414932359373,
+            0.0021554237862573635
+          ]
+        },
+        "rvalues_nonparametric - rvalues_conjugate": {
+          "difference_P_at_K": 0.0005808450920485597,
+          "conditional_ci95": [
+            -0.002155423786257365,
+            0.00420041493235937
+          ]
+        }
+      },
+      "coverage": {
+        "original_queries": 293,
+        "evaluated_queries": 293,
+        "excluded_queries": [],
+        "input_repetitions": 1,
+        "native_direction_fits": 586,
+        "native_successes": 586,
+        "native_failures": 0,
+        "rule": "A query is retained only when native nonparametric fits succeed in both directions and all input repetitions; all methods use the same retained queries."
+      },
+      "full_original_task_baselines": {
+        "raw": 0.2450432009129516,
+        "Euclidean": 0.25341296928327645,
+        "PertRank": 0.256655290102389,
+        "FR": 0.24197952218430036,
+        "FR_x_Euclidean": 0.2486348122866894,
+        "FR_x_PertRank": 0.2511945392491468,
+        "ASH": 0.2551194539249147,
+        "rvalues_conjugate": 0.2467005015019808
+      },
+      "failed_outcome_bounds": {
+        "rvalues_nonparametric_full_task_score_bounds": [
+          0.24728134659402928,
+          0.24728134659402928
+        ],
+        "PertRank_minus_nonparametric_full_task_difference_bounds": [
+          0.009373943508359739,
+          0.009373943508359739
+        ],
+        "definition": "Known successful direction/input/query scores retained; each failed direction score ranges over [0,1]. Deterministic missing-outcome bounds, not confidence intervals and not imputed scores."
+      },
+      "native_fit_status_counts": {
+        "native_success": 586
+      },
+      "interval_scope": "2000 original conditional paired query-block draws; original weights restricted and renormalized to the same retained queries. Fixed cells, candidates, controls and reference.",
+      "native_failure_type_counts": {}
+    },
+    "External_D1_Rest": {
+      "task": "External_D1_Rest",
+      "K": 10,
+      "scope": "complete_original_task",
+      "means": {
+        "raw": 0.22116560365513205,
+        "Euclidean": 0.2423875432525951,
+        "PertRank": 0.25224913494809703,
+        "FR": 0.22266435986159158,
+        "FR_x_Euclidean": 0.23408304498269897,
+        "FR_x_PertRank": 0.2493079584775087,
+        "ASH": 0.22041522491349483,
+        "rvalues_conjugate": 0.22031122856382382,
+        "rvalues_nonparametric": 0.21815639597034547
+      },
+      "comparisons": {
+        "raw - rvalues_nonparametric": {
+          "difference_P_at_K": 0.0030092076847865745,
+          "conditional_ci95": [
+            -0.0014628938177362188,
+            0.006877957749896424
+          ]
+        },
+        "Euclidean - rvalues_nonparametric": {
+          "difference_P_at_K": 0.02423114728224962,
+          "conditional_ci95": [
+            0.016781949170639673,
+            0.03224947221660576
+          ]
+        },
+        "PertRank - rvalues_nonparametric": {
+          "difference_P_at_K": 0.03409273897775156,
+          "conditional_ci95": [
+            0.027605058735810466,
+            0.040231228327468
+          ]
+        },
+        "FR - rvalues_nonparametric": {
+          "difference_P_at_K": 0.004507963891246108,
+          "conditional_ci95": [
+            -0.002177605495509392,
+            0.012857610280950636
+          ]
+        },
+        "FR_x_Euclidean - rvalues_nonparametric": {
+          "difference_P_at_K": 0.015926649012353494,
+          "conditional_ci95": [
+            0.007576776035663207,
+            0.026890328295052904
+          ]
+        },
+        "FR_x_PertRank - rvalues_nonparametric": {
+          "difference_P_at_K": 0.031151562507163222,
+          "conditional_ci95": [
+            0.022112758541574195,
+            0.04164837427179675
+          ]
+        },
+        "ASH - rvalues_nonparametric": {
+          "difference_P_at_K": 0.0022588289431493547,
+          "conditional_ci95": [
+            -0.0015609405084989272,
+            0.006234494304848307
+          ]
+        },
+        "rvalues_conjugate - rvalues_nonparametric": {
+          "difference_P_at_K": 0.002154832593478345,
+          "conditional_ci95": [
+            -0.0006247516459542607,
+            0.004741403909160521
+          ]
+        },
+        "rvalues_nonparametric - rvalues_conjugate": {
+          "difference_P_at_K": -0.002154832593478345,
+          "conditional_ci95": [
+            -0.004741403909160525,
+            0.0006247516459542601
+          ]
+        }
+      },
+      "coverage": {
+        "original_queries": 289,
+        "evaluated_queries": 289,
+        "excluded_queries": [],
+        "input_repetitions": 1,
+        "native_direction_fits": 578,
+        "native_successes": 578,
+        "native_failures": 0,
+        "rule": "A query is retained only when native nonparametric fits succeed in both directions and all input repetitions; all methods use the same retained queries."
+      },
+      "full_original_task_baselines": {
+        "raw": 0.221165603655132,
+        "Euclidean": 0.2423875432525952,
+        "PertRank": 0.2522491349480969,
+        "FR": 0.22266435986159172,
+        "FR_x_Euclidean": 0.23408304498269897,
+        "FR_x_PertRank": 0.2493079584775087,
+        "ASH": 0.2204152249134948,
+        "rvalues_conjugate": 0.22031122856382368
+      },
+      "failed_outcome_bounds": {
+        "rvalues_nonparametric_full_task_score_bounds": [
+          0.2181563959703454,
+          0.2181563959703454
+        ],
+        "PertRank_minus_nonparametric_full_task_difference_bounds": [
+          0.03409273897775153,
+          0.03409273897775153
+        ],
+        "definition": "Known successful direction/input/query scores retained; each failed direction score ranges over [0,1]. Deterministic missing-outcome bounds, not confidence intervals and not imputed scores."
+      },
+      "native_fit_status_counts": {
+        "native_success": 578
+      },
+      "interval_scope": "2000 original conditional paired query-block draws; original weights restricted and renormalized to the same retained queries. Fixed cells, candidates, controls and reference.",
+      "native_failure_type_counts": {}
+    },
+    "External_D2_Rest": {
+      "task": "External_D2_Rest",
+      "K": 10,
+      "scope": "matched_complete_queries_only",
+      "means": {
+        "raw": 0.23194356913820674,
+        "Euclidean": 0.26157894736842113,
+        "PertRank": 0.26596491228070196,
+        "FR": 0.23175438596491252,
+        "FR_x_Euclidean": 0.2618128654970761,
+        "FR_x_PertRank": 0.26175438596491224,
+        "ASH": 0.23999999999999996,
+        "rvalues_conjugate": 0.22954282774794826,
+        "rvalues_nonparametric": 0.23003628340470447
+      },
+      "comparisons": {
+        "raw - rvalues_nonparametric": {
+          "difference_P_at_K": 0.0019072857335022675,
+          "conditional_ci95": [
+            -0.002319656764055173,
+            0.006095750520662891
+          ]
+        },
+        "Euclidean - rvalues_nonparametric": {
+          "difference_P_at_K": 0.03154266396371666,
+          "conditional_ci95": [
+            0.023517850767797003,
+            0.04112499098499255
+          ]
+        },
+        "PertRank - rvalues_nonparametric": {
+          "difference_P_at_K": 0.03592862887599749,
+          "conditional_ci95": [
+            0.028563870792998776,
+            0.045239829419616295
+          ]
+        },
+        "FR - rvalues_nonparametric": {
+          "difference_P_at_K": 0.0017181025602080457,
+          "conditional_ci95": [
+            -0.005340438294651519,
+            0.008974275880077901
+          ]
+        },
+        "FR_x_Euclidean - rvalues_nonparametric": {
+          "difference_P_at_K": 0.031776582092371636,
+          "conditional_ci95": [
+            0.024178815091086277,
+            0.041354669005513746
+          ]
+        },
+        "FR_x_PertRank - rvalues_nonparametric": {
+          "difference_P_at_K": 0.03171810256020777,
+          "conditional_ci95": [
+            0.023723588200805956,
+            0.042241104843270885
+          ]
+        },
+        "ASH - rvalues_nonparametric": {
+          "difference_P_at_K": 0.009963716595295491,
+          "conditional_ci95": [
+            0.005112666272757478,
+            0.014056691750616893
+          ]
+        },
+        "rvalues_conjugate - rvalues_nonparametric": {
+          "difference_P_at_K": -0.0004934556567562087,
+          "conditional_ci95": [
+            -0.003989767168618185,
+            0.0031155910975791358
+          ]
+        },
+        "rvalues_nonparametric - rvalues_conjugate": {
+          "difference_P_at_K": 0.0004934556567562087,
+          "conditional_ci95": [
+            -0.0031155910975791366,
+            0.003989767168618184
+          ]
+        }
+      },
+      "coverage": {
+        "original_queries": 289,
+        "evaluated_queries": 285,
+        "excluded_queries": [
+          "ENSG00000121594",
+          "ENSG00000169896",
+          "ENSG00000126822",
+          "ENSG00000160593"
+        ],
+        "input_repetitions": 1,
+        "native_direction_fits": 578,
+        "native_successes": 574,
+        "native_failures": 4,
+        "rule": "A query is retained only when native nonparametric fits succeed in both directions and all input repetitions; all methods use the same retained queries."
+      },
+      "full_original_task_baselines": {
+        "raw": 0.23288552665878515,
+        "Euclidean": 0.26262975778546715,
+        "PertRank": 0.2673010380622837,
+        "FR": 0.2332179930795848,
+        "FR_x_Euclidean": 0.2626874279123414,
+        "FR_x_PertRank": 0.26280276816609,
+        "ASH": 0.24048442906574394,
+        "rvalues_conjugate": 0.23051801352306311
+      },
+      "failed_outcome_bounds": {
+        "rvalues_nonparametric_full_task_score_bounds": [
+          0.22927453553751134,
+          0.23619495076242483
+        ],
+        "PertRank_minus_nonparametric_full_task_difference_bounds": [
+          0.031106087299858892,
+          0.03802650252477238
+        ],
+        "definition": "Known successful direction/input/query scores retained; each failed direction score ranges over [0,1]. Deterministic missing-outcome bounds, not confidence intervals and not imputed scores."
+      },
+      "native_fit_status_counts": {
+        "native_success": 574,
+        "failed": 4
+      },
+      "interval_scope": "2000 original conditional paired query-block draws; original weights restricted and renormalized to the same retained queries. Fixed cells, candidates, controls and reference.",
+      "native_failure_type_counts": {
+        "native_numerical_error": 4
+      }
+    },
+    "D4_Rest": {
+      "task": "D4_Rest",
+      "K": 25,
+      "scope": "matched_complete_queries_only",
+      "means": {
+        "raw": 0.2995825356232581,
+        "Euclidean": 0.3546087731331135,
+        "PertRank": 0.3777959109752252,
+        "FR": 0.3404435901633499,
+        "ASH": 0.31048637023743275,
+        "rvalues_conjugate": 0.2877328882728756,
+        "rvalues_nonparametric": 0.2904239867942203
+      },
+      "comparisons": {
+        "raw - rvalues_nonparametric": {
+          "difference_P_at_K": 0.009158548829037771,
+          "conditional_ci95": [
+            0.004583453529185984,
+            0.015078411727072052
+          ]
+        },
+        "Euclidean - rvalues_nonparametric": {
+          "difference_P_at_K": 0.06418478633889318,
+          "conditional_ci95": [
+            0.057126521401357856,
+            0.07079058505695103
+          ]
+        },
+        "PertRank - rvalues_nonparametric": {
+          "difference_P_at_K": 0.08737192418100487,
+          "conditional_ci95": [
+            0.08072573200676568,
+            0.09410040452317663
+          ]
+        },
+        "FR - rvalues_nonparametric": {
+          "difference_P_at_K": 0.050019603369129584,
+          "conditional_ci95": [
+            0.03386902800822992,
+            0.06425886846952493
+          ]
+        },
+        "ASH - rvalues_nonparametric": {
+          "difference_P_at_K": 0.020062383443212428,
+          "conditional_ci95": [
+            0.011600568464610727,
+            0.028004164608480556
+          ]
+        },
+        "rvalues_conjugate - rvalues_nonparametric": {
+          "difference_P_at_K": -0.002691098521344748,
+          "conditional_ci95": [
+            -0.005574037456626274,
+            -0.0007974000773503315
+          ]
+        },
+        "rvalues_nonparametric - rvalues_conjugate": {
+          "difference_P_at_K": 0.002691098521344748,
+          "conditional_ci95": [
+            0.0007974000773503312,
+            0.005574037456626274
+          ]
+        }
+      },
+      "coverage": {
+        "original_queries": 300,
+        "evaluated_queries": 294,
+        "excluded_queries": [
+          "ENSG00000211751",
+          "ENSG00000102245",
+          "ENSG00000154165",
+          "ENSG00000136161",
+          "ENSG00000120833",
+          "ENSG00000075826"
+        ],
+        "input_repetitions": 5,
+        "native_direction_fits": 3000,
+        "native_successes": 2994,
+        "native_failures": 6,
+        "rule": "A query is retained only when native nonparametric fits succeed in both directions and all input repetitions; all methods use the same retained queries."
+      },
+      "full_original_task_baselines": {
+        "raw": 0.30175088491079294,
+        "Euclidean": 0.35564993100378434,
+        "PertRank": 0.37917332608905385,
+        "FR": 0.34288805169341613,
+        "ASH": 0.31228997616601734,
+        "rvalues_conjugate": 0.28996489717408463
+      },
+      "failed_outcome_bounds": {
+        "rvalues_nonparametric_full_task_score_bounds": [
+          0.29193550705833604,
+          0.29393550705833604
+        ],
+        "PertRank_minus_nonparametric_full_task_difference_bounds": [
+          0.08523781903071781,
+          0.08723781903071781
+        ],
+        "definition": "Known successful direction/input/query scores retained; each failed direction score ranges over [0,1]. Deterministic missing-outcome bounds, not confidence intervals and not imputed scores."
+      },
+      "native_fit_status_counts": {
+        "native_success": 2994,
+        "failed": 6
+      },
+      "interval_scope": "2000 original conditional paired query-block draws; original weights restricted and renormalized to the same retained queries. Fixed cells, candidates, controls and reference.",
+      "native_failure_type_counts": {
+        "native_numerical_error": 6
+      }
+    },
+    "D4_Stim8hr": {
+      "task": "D4_Stim8hr",
+      "K": 25,
+      "scope": "matched_complete_queries_only",
+      "means": {
+        "raw": 0.31534972802693795,
+        "Euclidean": 0.3777202472358946,
+        "PertRank": 0.39287839447495426,
+        "FR": 0.35501614143261184,
+        "ASH": 0.331888396754872,
+        "rvalues_conjugate": 0.300656301583386,
+        "rvalues_nonparametric": 0.3014848077896175
+      },
+      "comparisons": {
+        "raw - rvalues_nonparametric": {
+          "difference_P_at_K": 0.013864920237320444,
+          "conditional_ci95": [
+            0.009387103178784044,
+            0.018021914982584306
+          ]
+        },
+        "Euclidean - rvalues_nonparametric": {
+          "difference_P_at_K": 0.07623543944627709,
+          "conditional_ci95": [
+            0.06928140012375555,
+            0.08148702120517758
+          ]
+        },
+        "PertRank - rvalues_nonparametric": {
+          "difference_P_at_K": 0.09139358668533676,
+          "conditional_ci95": [
+            0.08534997287936605,
+            0.09660521460057342
+          ]
+        },
+        "FR - rvalues_nonparametric": {
+          "difference_P_at_K": 0.05353133364299434,
+          "conditional_ci95": [
+            0.038722080472562176,
+            0.06282155736965706
+          ]
+        },
+        "ASH - rvalues_nonparametric": {
+          "difference_P_at_K": 0.03040358896525447,
+          "conditional_ci95": [
+            0.026485912634620343,
+            0.03433074283030286
+          ]
+        },
+        "rvalues_conjugate - rvalues_nonparametric": {
+          "difference_P_at_K": -0.000828506206231483,
+          "conditional_ci95": [
+            -0.0024400229106156567,
+            0.0010154240978858568
+          ]
+        },
+        "rvalues_nonparametric - rvalues_conjugate": {
+          "difference_P_at_K": 0.000828506206231483,
+          "conditional_ci95": [
+            -0.0010154240978858572,
+            0.002440022910615655
+          ]
+        }
+      },
+      "coverage": {
+        "original_queries": 300,
+        "evaluated_queries": 294,
+        "excluded_queries": [
+          "ENSG00000211751",
+          "ENSG00000164398",
+          "ENSG00000188404",
+          "ENSG00000186827",
+          "ENSG00000091972",
+          "ENSG00000115604"
+        ],
+        "input_repetitions": 5,
+        "native_direction_fits": 3000,
+        "native_successes": 2992,
+        "native_failures": 8,
+        "rule": "A query is retained only when native nonparametric fits succeed in both directions and all input repetitions; all methods use the same retained queries."
+      },
+      "full_original_task_baselines": {
+        "raw": 0.31690940013306584,
+        "Euclidean": 0.3785791756245099,
+        "PertRank": 0.39372749325212164,
+        "FR": 0.35672915193729265,
+        "ASH": 0.33303729548644123,
+        "rvalues_conjugate": 0.30236317555171827
+      },
+      "failed_outcome_bounds": {
+        "rvalues_nonparametric_full_task_score_bounds": [
+          0.3022151116338253,
+          0.30488177830049196
+        ],
+        "PertRank_minus_nonparametric_full_task_difference_bounds": [
+          0.08884571495162968,
+          0.09151238161829633
+        ],
+        "definition": "Known successful direction/input/query scores retained; each failed direction score ranges over [0,1]. Deterministic missing-outcome bounds, not confidence intervals and not imputed scores."
+      },
+      "native_fit_status_counts": {
+        "native_success": 2992,
+        "failed": 8
+      },
+      "interval_scope": "2000 original conditional paired query-block draws; original weights restricted and renormalized to the same retained queries. Fixed cells, candidates, controls and reference.",
+      "native_failure_type_counts": {
+        "native_nonconvergence": 4,
+        "native_numerical_error": 4
+      }
+    }
+  },
+  "combined": {
+    "D4_equal_state": {
+      "scope": "matched_complete_queries_only",
+      "means": {
+        "raw": 0.307466131825098,
+        "Euclidean": 0.366164510184504,
+        "PertRank": 0.3853371527250897,
+        "FR": 0.3477298657979809,
+        "ASH": 0.3211873834961524,
+        "rvalues_conjugate": 0.2941945949281308,
+        "rvalues_nonparametric": 0.2959543972919189
+      },
+      "comparisons": {
+        "raw - rvalues_nonparametric": {
+          "difference_P_at_K": 0.011511734533179108,
+          "conditional_ci95": [
+            0.00821992721149405,
+            0.015047592884373068
+          ]
+        },
+        "Euclidean - rvalues_nonparametric": {
+          "difference_P_at_K": 0.07021011289258511,
+          "conditional_ci95": [
+            0.0650958506878449,
+            0.0744552807441397
+          ]
+        },
+        "PertRank - rvalues_nonparametric": {
+          "difference_P_at_K": 0.08938275543317081,
+          "conditional_ci95": [
+            0.08465600719087187,
+            0.09377867139227114
+          ]
+        },
+        "FR - rvalues_nonparametric": {
+          "difference_P_at_K": 0.05177546850606196,
+          "conditional_ci95": [
+            0.039978900099305166,
+            0.06028859310792541
+          ]
+        },
+        "ASH - rvalues_nonparametric": {
+          "difference_P_at_K": 0.025232986204233476,
+          "conditional_ci95": [
+            0.020388736755545672,
+            0.02972340586363785
+          ]
+        },
+        "rvalues_conjugate - rvalues_nonparametric": {
+          "difference_P_at_K": -0.0017598023637880877,
+          "conditional_ci95": [
+            -0.0032737962171443787,
+            -0.00041512074681511316
+          ]
+        },
+        "rvalues_nonparametric - rvalues_conjugate": {
+          "difference_P_at_K": 0.0017598023637880877,
+          "conditional_ci95": [
+            0.0004151207468151119,
+            0.0032737962171443783
+          ]
+        }
+      },
+      "interval_scope": "Original independently spawned state-specific query-block draws; states of one donor, not independent donors."
+    },
+    "External_equal_source": {
+      "means": {
+        "raw": 0.23271745790209683,
+        "Euclidean": 0.2524598199680975,
+        "PertRank": 0.25828977911039597,
+        "FR": 0.23213275600360148,
+        "FR_x_Euclidean": 0.24817690758882147,
+        "FR_x_PertRank": 0.25408562789718925,
+        "ASH": 0.2385115596128032,
+        "rvalues_conjugate": 0.2321848526045843,
+        "rvalues_nonparametric": 0.23182467532302645
+      },
+      "scope": "source_equal_mean_of_matched_complete_queries",
+      "comparisons": {
+        "raw - rvalues_nonparametric": 0.0008927825790703836,
+        "Euclidean - rvalues_nonparametric": 0.020635144645071074,
+        "PertRank - rvalues_nonparametric": 0.02646510378736952,
+        "FR - rvalues_nonparametric": 0.00030808068057502913,
+        "FR_x_Euclidean - rvalues_nonparametric": 0.01635223226579502,
+        "FR_x_PertRank - rvalues_nonparametric": 0.0222609525741628,
+        "ASH - rvalues_nonparametric": 0.006686884289776762,
+        "rvalues_conjugate - rvalues_nonparametric": 0.00036017728155784967
+      },
+      "population_CI": null,
+      "interval_scope": "Three inputs share one external reference; no pooled source-population confidence interval."
+    }
+  },
+  "pending_tasks": [],
+  "fit_status_counts": {
+    "native_success": 7724,
+    "failed": 18
+  },
+  "failures": [
+    {
+      "task": "External_D2_Rest",
+      "input_id": "0",
+      "query_index": "122",
+      "query_id": "ENSG00000121594",
+      "direction": "1",
+      "n_candidates": "63",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.00100000000000122"
+    },
+    {
+      "task": "External_D2_Rest",
+      "input_id": "0",
+      "query_index": "229",
+      "query_id": "ENSG00000169896",
+      "direction": "1",
+      "n_candidates": "63",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.00100000000000122"
+    },
+    {
+      "task": "External_D2_Rest",
+      "input_id": "0",
+      "query_index": "244",
+      "query_id": "ENSG00000126822",
+      "direction": "1",
+      "n_candidates": "63",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.00799999999999912"
+    },
+    {
+      "task": "External_D2_Rest",
+      "input_id": "0",
+      "query_index": "284",
+      "query_id": "ENSG00000160593",
+      "direction": "1",
+      "n_candidates": "63",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.00100000000000122"
+    },
+    {
+      "task": "D4_Rest",
+      "input_id": "0",
+      "query_index": "13",
+      "query_id": "ENSG00000102245",
+      "direction": "1",
+      "n_candidates": "589",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.0839999999999996"
+    },
+    {
+      "task": "D4_Rest",
+      "input_id": "1",
+      "query_index": "140",
+      "query_id": "ENSG00000136161",
+      "direction": "1",
+      "n_candidates": "589",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.0219999999999914"
+    },
+    {
+      "task": "D4_Rest",
+      "input_id": "2",
+      "query_index": "0",
+      "query_id": "ENSG00000211751",
+      "direction": "1",
+      "n_candidates": "589",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.0869999999999997"
+    },
+    {
+      "task": "D4_Rest",
+      "input_id": "2",
+      "query_index": "196",
+      "query_id": "ENSG00000120833",
+      "direction": "1",
+      "n_candidates": "589",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.0290000000000248"
+    },
+    {
+      "task": "D4_Rest",
+      "input_id": "4",
+      "query_index": "41",
+      "query_id": "ENSG00000154165",
+      "direction": "1",
+      "n_candidates": "589",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.0229999999999961"
+    },
+    {
+      "task": "D4_Rest",
+      "input_id": "4",
+      "query_index": "226",
+      "query_id": "ENSG00000075826",
+      "direction": "1",
+      "n_candidates": "589",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.021000000000015"
+    },
+    {
+      "task": "D4_Stim8hr",
+      "input_id": "0",
+      "query_index": "77",
+      "query_id": "ENSG00000188404",
+      "direction": "1",
+      "n_candidates": "561",
+      "status": "failed",
+      "prior_mean": "-0.0267113353709456",
+      "prior_variance": "0.0236615576578118",
+      "alpha_grid_n": "561",
+      "n_support": "373",
+      "convergence": "1",
+      "n_unique_scores": "251",
+      "warnings": "Selecting bandwidth *not* using 'weights'",
+      "error": "Native nonparametric prior did not converge",
+      "elapsed_seconds": "4.746"
+    },
+    {
+      "task": "D4_Stim8hr",
+      "input_id": "0",
+      "query_index": "77",
+      "query_id": "ENSG00000188404",
+      "direction": "-1",
+      "n_candidates": "561",
+      "status": "failed",
+      "prior_mean": "0.0267113858405342",
+      "prior_variance": "0.0236611769606791",
+      "alpha_grid_n": "561",
+      "n_support": "373",
+      "convergence": "1",
+      "n_unique_scores": "251",
+      "warnings": "Selecting bandwidth *not* using 'weights'",
+      "error": "Native nonparametric prior did not converge",
+      "elapsed_seconds": "4.584"
+    },
+    {
+      "task": "D4_Stim8hr",
+      "input_id": "3",
+      "query_index": "31",
+      "query_id": "ENSG00000164398",
+      "direction": "1",
+      "n_candidates": "561",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.0139999999999993"
+    },
+    {
+      "task": "D4_Stim8hr",
+      "input_id": "3",
+      "query_index": "79",
+      "query_id": "ENSG00000186827",
+      "direction": "1",
+      "n_candidates": "561",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.0150000000000006"
+    },
+    {
+      "task": "D4_Stim8hr",
+      "input_id": "4",
+      "query_index": "2",
+      "query_id": "ENSG00000211751",
+      "direction": "1",
+      "n_candidates": "561",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.0130000000000003"
+    },
+    {
+      "task": "D4_Stim8hr",
+      "input_id": "4",
+      "query_index": "89",
+      "query_id": "ENSG00000091972",
+      "direction": "1",
+      "n_candidates": "561",
+      "status": "failed",
+      "prior_mean": "-0.0498043511332757",
+      "prior_variance": "0.0271611528092489",
+      "alpha_grid_n": "561",
+      "n_support": "373",
+      "convergence": "1",
+      "n_unique_scores": "251",
+      "warnings": "Selecting bandwidth *not* using 'weights'",
+      "error": "Native nonparametric prior did not converge",
+      "elapsed_seconds": "4.72800000000001"
+    },
+    {
+      "task": "D4_Stim8hr",
+      "input_id": "4",
+      "query_index": "89",
+      "query_id": "ENSG00000091972",
+      "direction": "-1",
+      "n_candidates": "561",
+      "status": "failed",
+      "prior_mean": "0.0498076985908631",
+      "prior_variance": "0.0271564198327552",
+      "alpha_grid_n": "561",
+      "n_support": "373",
+      "convergence": "1",
+      "n_unique_scores": "251",
+      "warnings": "Selecting bandwidth *not* using 'weights'",
+      "error": "Native nonparametric prior did not converge",
+      "elapsed_seconds": "4.964"
+    },
+    {
+      "task": "D4_Stim8hr",
+      "input_id": "4",
+      "query_index": "246",
+      "query_id": "ENSG00000115604",
+      "direction": "1",
+      "n_candidates": "561",
+      "status": "failed",
+      "prior_mean": "NA",
+      "prior_variance": "NA",
+      "alpha_grid_n": "NA",
+      "n_support": "NA",
+      "convergence": "NA",
+      "n_unique_scores": "1",
+      "warnings": "",
+      "error": "missing value where TRUE/FALSE needed",
+      "elapsed_seconds": "0.0149999999999864"
+    }
+  ],
+  "failed_query_handling": "No imputation. Report matched complete queries with coverage plus deterministic full-task missing-outcome bounds. Failed native-default task is not claimed completed.",
+  "native_failure_type_counts": {
+    "native_numerical_error": 14,
+    "native_nonconvergence": 4
+  }
+}

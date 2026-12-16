@@ -1,0 +1,256 @@
+{
+ "experiment": "E2 Stage 7 VIPerturb-seq (cross-laboratory)",
+ "n_candidates": 719,
+ "random_baseline": 0.03477051460361613,
+ "n_query": 300,
+ "control_kind": "pseudo-control: no non-targeting cells, drawn from perturbed cells",
+ "arms": {
+  "raw": {
+   "orig": 0.06586666666666667,
+   "rand": 0.06520000000000001,
+   "exp": 0.06553546192954629,
+   "tie_pred_max": 714,
+   "tie_truth_max": 1,
+   "tie_pred_mean": 11.213333333333333,
+   "tie_truth_mean": 1.0
+  },
+  "rescue": {
+   "orig": 0.08766666666666668,
+   "rand": 0.08766666666666668,
+   "exp": 0.08766666666666668,
+   "tie_pred_max": 1,
+   "tie_truth_max": 1,
+   "tie_pred_mean": 1.0,
+   "tie_truth_mean": 1.0
+  },
+  "lowrank1": {
+   "orig": 0.056666666666666664,
+   "rand": 0.056666666666666664,
+   "exp": 0.056666666666666664,
+   "tie_pred_max": 1,
+   "tie_truth_max": 1,
+   "tie_pred_mean": 1.0,
+   "tie_truth_mean": 1.0
+  },
+  "lowrank80": {
+   "orig": 0.08493333333333333,
+   "rand": 0.08493333333333333,
+   "exp": 0.08493333333333333,
+   "tie_pred_max": 1,
+   "tie_truth_max": 1,
+   "tie_pred_mean": 1.0,
+   "tie_truth_mean": 1.0
+  },
+  "lowrank1_eb": {
+   "orig": 0.07833333333333334,
+   "rand": 0.07833333333333334,
+   "exp": 0.07833333333333334,
+   "tie_pred_max": 1,
+   "tie_truth_max": 1,
+   "tie_pred_mean": 1.0,
+   "tie_truth_mean": 1.0
+  },
+  "lowrank80_eb": {
+   "orig": 0.08473333333333334,
+   "rand": 0.08473333333333334,
+   "exp": 0.08473333333333334,
+   "tie_pred_max": 1,
+   "tie_truth_max": 1,
+   "tie_pred_mean": 1.0,
+   "tie_truth_mean": 1.0
+  },
+  "w0y": {
+   "orig": 0.09086666666666667,
+   "rand": 0.09066666666666667,
+   "exp": 0.09079056401024331,
+   "tie_pred_max": 713,
+   "tie_truth_max": 1,
+   "tie_pred_mean": 3.816666666666667,
+   "tie_truth_mean": 1.0
+  },
+  "none": {
+   "orig": 0.03866666666666667,
+   "rand": 0.0242,
+   "exp": 0.034774065909657356,
+   "tie_pred_max": 719,
+   "tie_truth_max": 1,
+   "tie_pred_mean": 718.9266666666666,
+   "tie_truth_mean": 1.0
+  },
+  "ceiling_raw": {
+   "orig": 0.08006666666666667,
+   "rand": 0.07966666666666668,
+   "exp": 0.07982138125897224,
+   "tie_pred_max": 708,
+   "tie_truth_max": 1,
+   "tie_pred_mean": 9.018333333333333,
+   "tie_truth_mean": 1.0
+  }
+ },
+ "tests": {
+  "orig": {
+   "T1": {
+    "diff": 0.021800000000000003,
+    "ci95": [
+     0.016985099063741252,
+     0.028582974583988733
+    ],
+    "lower_one_sided_95": 0.01778697855665138,
+    "p_one_sided": 0.0,
+    "p_holm": 0.0,
+    "pass": true
+   },
+   "T2": {
+    "diff": 0.002933333333333334,
+    "ci95": [
+     -0.00017533444816053502,
+     0.005962275870151178
+    ],
+    "lower_one_sided_95": 0.0003197232704402515,
+    "p_one_sided": 0.03,
+    "p_holm": 0.03,
+    "pass": true
+   },
+   "T3_lowrank1_eb_minus_raw": {
+    "diff": 0.012466666666666666,
+    "ci95": [
+     0.007552861088057693,
+     0.01907107203630175
+    ],
+    "lower_one_sided_95": 0.008243918130206399,
+    "p_one_sided": 0.0
+   },
+   "T3_rescue_minus_lowrank1_eb": {
+    "diff": 0.009333333333333332,
+    "ci95": [
+     0.003174342572850035,
+     0.016169898500227226
+    ],
+    "lower_one_sided_95": 0.004299128591615639,
+    "p_one_sided": 0.004
+   },
+   "A5_w0y_minus_raw": {
+    "diff": 0.025,
+    "ci95": [
+     0.020392042863657093,
+     0.03100930727296902
+    ],
+    "lower_one_sided_95": 0.02102047502047502,
+    "p_one_sided": 0.0
+   },
+   "rescue_minus_w0y": {
+    "diff": -0.0031999999999999997,
+    "ci95": [
+     -0.009969435736677116,
+     0.0038663635754713813
+    ],
+    "lower_one_sided_95": -0.008865628524004411,
+    "p_one_sided": 0.809
+   }
+  },
+  "exp": {
+   "T1": {
+    "diff": 0.02213120473712039,
+    "ci95": [
+     0.017072092148299682,
+     0.029407316475427957
+    ],
+    "lower_one_sided_95": 0.01784690099301446,
+    "p_one_sided": 0.0,
+    "p_holm": 0.0,
+    "pass": true
+   },
+   "T2": {
+    "diff": 0.002933333333333334,
+    "ci95": [
+     -0.00017533444816053502,
+     0.005962275870151178
+    ],
+    "lower_one_sided_95": 0.0003197232704402515,
+    "p_one_sided": 0.03,
+    "p_holm": 0.03,
+    "pass": true
+   },
+   "T3_lowrank1_eb_minus_raw": {
+    "diff": 0.012797871403787058,
+    "ci95": [
+     0.008017972503704746,
+     0.019122747057988543
+    ],
+    "lower_one_sided_95": 0.008676476059594044,
+    "p_one_sided": 0.0
+   },
+   "T3_rescue_minus_lowrank1_eb": {
+    "diff": 0.009333333333333332,
+    "ci95": [
+     0.003174342572850035,
+     0.016169898500227226
+    ],
+    "lower_one_sided_95": 0.004299128591615639,
+    "p_one_sided": 0.004
+   },
+   "A5_w0y_minus_raw": {
+    "diff": 0.02525510208069704,
+    "ci95": [
+     0.02062475692195219,
+     0.031248839216229556
+    ],
+    "lower_one_sided_95": 0.02131293011924662,
+    "p_one_sided": 0.0
+   },
+   "rescue_minus_w0y": {
+    "diff": -0.003123897343576647,
+    "ci95": [
+     -0.009990876339306603,
+     0.003911185743327615
+    ],
+    "lower_one_sided_95": -0.008823105044478977,
+    "p_one_sided": 0.8035
+   }
+  }
+ },
+ "nesting": {
+  "status": "pending custodian: per-cell sample / orig.ident live only in the .rds",
+  "script": "custodian/e2_stage7/nesting_check_stage7.R",
+  "targets_file": "custodian/e2_stage7/stage7_main_targets.txt",
+  "note": "Zenodo record 18460279 splits the genome-wide screen into binA/B/C files; its description says each holds all non-targeting cells and a random subset of perturbations, i.e. storage bins, not batches. The pseudo-control is drawn from all perturbed cells, and the truth comes from another laboratory, so no batch offset can be shared by prediction and truth (the mechanism that favoured raw in KOLF); an offset present only in the prediction could lower agreement, not raise it. The check is still owed."
+ },
+ "design_checks": [
+  {
+   "check": "committed lists raw re-derive from the prediction rows",
+   "reproduced": true
+  },
+  {
+   "check": "committed lists rescue re-derive from the prediction rows",
+   "reproduced": true
+  },
+  {
+   "check": "committed lists lowrank1 re-derive from the prediction rows",
+   "reproduced": true
+  },
+  {
+   "check": "committed lists lowrank80 re-derive from the prediction rows",
+   "reproduced": true
+  },
+  {
+   "check": "committed lists lowrank1_eb re-derive from the prediction rows",
+   "reproduced": true
+  },
+  {
+   "check": "committed lists lowrank80_eb re-derive from the prediction rows",
+   "reproduced": true
+  },
+  {
+   "check": "committed lists w0y re-derive from the prediction rows",
+   "reproduced": true
+  },
+  {
+   "check": "committed lists none re-derive from the prediction rows",
+   "reproduced": true
+  },
+  {
+   "check": "committed lists ceiling_raw re-derive from the prediction rows",
+   "reproduced": true
+  }
+ ]
+}

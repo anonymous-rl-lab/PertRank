@@ -1,6 +1,8 @@
-# Numeric offline replay and figure environment (Python 3.12).
-# Install dependencies before running; the replay itself never installs packages.
 numpy==2.3.5
 scipy==1.17.0
-matplotlib==3.10.8
 pandas==2.2.3
+matplotlib==3.10.8
+PyMuPDF==1.26.6
+pypdf==6.21.4
+fonttools==4.61.1
+Pillow==13.0.0

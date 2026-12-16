@@ -1,0 +1,5 @@
+source,lists,initial_cutoff_ties,stable_by_range_bound,no_turnover,turnover,turnover_same_precision,gain,loss
+D1,578,0,0,35,543,342,126,75
+D2,578,0,0,81,497,326,97,74
+D3,586,0,0,70,516,306,109,101
+pooled_counts,1742,0,0,186,1556,974,332,250
